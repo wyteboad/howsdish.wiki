@@ -1,4 +1,4 @@
-# Howsdish's Wiki : Q&A, FAQ, Info, etc.
+# Howsdish's Wiki
 
 ## Info
 
